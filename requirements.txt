@@ -1,0 +1,10 @@
+numpy>=1.26,<3
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+
+# Jupyter runtime used to open and execute the preprocessing and EDA notebooks.
+ipython>=8.18,<10
+ipykernel>=6.29,<8
+jupyterlab>=4.1,<5
+nbformat>=5.9,<6
+nbclient>=0.9,<1
